@@ -1,0 +1,9 @@
+Mkdir git-practice
+Cd git practice
+Touch practice.txt
+Git add .
+Git remote add origin https://
+Git push -u origin main
+Git branch
+Git commit -m "yeeeeeee"
+Git push -u origin main
